@@ -1,5 +1,6 @@
 function showNumberWithAnimation(i, j, number){
   var numberCell = $('#number-cell-' + i + '-' + j);
+  
   numberCell.css('color', getNumberColor(number));
   numberCell.css('background', getNumberBackgroundColor(number));
   numberCell.text(number);
